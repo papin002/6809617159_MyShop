@@ -105,9 +105,9 @@ div {
 }
 
 .products_box {
-    display: block;              /* ให้ทั้งกล่องคลิกได้ */
-    text-decoration: none;       /* เอาขีดเส้นใต้ลิงก์ออก */
-    color: inherit;              /* ใช้สีตัวอักษรตามปกติ */
+    display: block;       
+    text-decoration: none;
+    color: inherit;
     background-color: #ffffff;
     border: 2px solid #000000;
     border-radius: 10px;
@@ -139,8 +139,8 @@ div {
 
 .product-image {
     width: 100%;
-    aspect-ratio: 1 / 1; /* ทำให้เป็นสี่เหลี่ยมจัตุรัส */
-    object-fit: cover;   /* ครอบรูปให้เต็มช่อง */
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
     border-radius: 8px;
 }
 
