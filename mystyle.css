@@ -164,3 +164,29 @@ footer {
 html {
     scroll-behavior: smooth;
 }
+
+.brand-row {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #000;
+    color: #fff;
+    padding: 70px 0;
+    position: relative;
+}
+
+.brand-btn {
+    position: absolute;
+    left: 20px;
+    background-color: #ffffff;
+    color: #fff;
+    text-decoration: none;
+    padding: 10px 20px;
+    border-radius: 8px;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+}
+
+.brand-btn:hover {
+    background-color: #ffffff;
+}
